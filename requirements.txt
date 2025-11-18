@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+openpyxl   # if you want Excel upload support
